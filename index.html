@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f1eadb">
+    <meta name="description" content="Le Petit Courant, un journal à feuilleter sur écran.">
+    <title>Le Petit Courant — Le journal à feuilleter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="reader" aria-label="Journal Le Petit Courant">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Le Petit Courant, accueil">LE PETIT COURANT</a>
+        <span class="edition">ÉDITION DU DIMANCHE <span aria-hidden="true">·</span> N° 018</span>
+      </header>
+
+      <section class="book-area" aria-label="Journal interactif">
+        <button class="nav-button nav-previous" type="button" aria-label="Page précédente">
+          <span aria-hidden="true">←</span>
+        </button>
+
+        <div class="book" aria-live="polite">
+          <article class="page cover is-active" data-page="0" aria-label="Couverture">
+            <div class="cover-topline">
+              <span>LE JOURNAL DES IDÉES CLAIRES</span>
+              <span>5 MIN DE LECTURE</span>
+            </div>
+            <div class="cover-title">
+              <p class="eyebrow">LE RENDEZ-VOUS DU DIMANCHE</p>
+              <h1>Le Petit<br><span>Courant</span></h1>
+              <p class="cover-deck">Des histoires qui font<br>du bien à la curiosité.</p>
+            </div>
+            <div class="cover-art" aria-hidden="true">
+              <div class="sun"></div>
+              <div class="hill hill-back"></div>
+              <div class="hill hill-front"></div>
+              <div class="flower flower-one">✳</div>
+              <div class="flower flower-two">✳</div>
+              <div class="flower flower-three">✳</div>
+            </div>
+            <div class="cover-bottom">
+              <span>05 DÉCEMBRE 2026</span>
+              <span class="cover-note">À lire au calme, à partager partout.</span>
+              <span>01 / 05</span>
+            </div>
+          </article>
+
+          <article class="page article-page" data-page="1" aria-label="Page 2 : la ville prend racine">
+            <div class="page-heading">
+              <span class="section-label">LA VIE EN VILLE</span>
+              <span class="page-number">02</span>
+            </div>
+            <div class="article-layout">
+              <div class="article-copy">
+                <p class="kicker">INITIATIVE · 4 MIN</p>
+                <h2>La ville<br>prend racine</h2>
+                <p class="standfirst">Sur les toits, entre deux immeubles, les jardins partagés font pousser bien plus que des légumes.</p>
+                <div class="byline"><span class="byline-dot"></span> Par Camille Moreau</div>
+                <p class="body-copy">Au début, il n’y avait qu’une terrasse oubliée et quelques bacs en bois. Aujourd’hui, les voisins s’y retrouvent chaque semaine pour semer, arroser et échanger leurs récoltes.</p>
+                <p class="body-copy">« On a appris à se connaître en plantant des tomates », sourit Nadia, qui habite le quartier depuis dix ans. Le jardin est devenu un petit refuge, ouvert à toutes les générations.</p>
+              </div>
+              <div class="garden-illustration" role="img" aria-label="Illustration d'un jardin sur les toits de la ville">
+                <div class="garden-sun"></div><div class="building building-one"></div><div class="building building-two"></div>
+                <div class="roof"></div><div class="planter planter-one"><i></i><i></i><i></i></div>
+                <div class="planter planter-two"><i></i><i></i><i></i></div>
+                <span class="art-caption">Un coin de verdure<br>au-dessus des rues.</span>
+              </div>
+            </div>
+            <div class="page-footer"><span>LE PETIT COURANT</span><span>LES PETITES POUSSES FONT LES GRANDS JARDINS</span></div>
+          </article>
+
+          <article class="page article-page" data-page="2" aria-label="Page 3 : le pouvoir des petites pauses">
+            <div class="page-heading">
+              <span class="section-label">PRENDRE LE TEMPS</span>
+              <span class="page-number">03</span>
+            </div>
+            <div class="quiet-page">
+              <p class="kicker">BIEN-ÊTRE · 3 MIN</p>
+              <h2>Le pouvoir<br>des petites pauses</h2>
+              <p class="standfirst">Et si l’on n’avait pas besoin de tout arrêter pour souffler un peu ?</p>
+              <div class="quote-card">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>Une pause, ce n’est pas perdre du temps. C’est se donner la chance de mieux le retrouver.</blockquote>
+                <span class="quote-credit">— Le carnet du dimanche</span>
+              </div>
+              <div class="three-tips">
+                <div><span class="tip-number">01</span><p><strong>Regarder dehors</strong><br>Une minute à la fenêtre, sans écran.</p></div>
+                <div><span class="tip-number">02</span><p><strong>Respirer lentement</strong><br>Trois inspirations, trois expirations.</p></div>
+                <div><span class="tip-number">03</span><p><strong>Boire un verre d’eau</strong><br>Et laisser son esprit vagabonder.</p></div>
+              </div>
+            </div>
+            <div class="page-footer"><span>LE PETIT COURANT</span><span>UN PEU D’AIR CHANGE TOUT</span></div>
+          </article>
+
+          <article class="page article-page" data-page="3" aria-label="Page 4 : le ciel à portée de jumelles">
+            <div class="page-heading">
+              <span class="section-label">CURIOSITÉS</span>
+              <span class="page-number">04</span>
+            </div>
+            <div class="sky-page">
+              <div class="sky-copy">
+                <p class="kicker">ASTRONOMIE · 5 MIN</p>
+                <h2>Le ciel à portée<br>de jumelles</h2>
+                <p class="standfirst">Pas besoin d’un observatoire pour s’émerveiller : une soirée claire et une paire de jumelles suffisent.</p>
+                <p class="body-copy">La Lune révèle ses reliefs dès que l’on prend le temps de l’observer. Choisissez un soir où elle n’est pas pleine : les ombres dessinent alors cratères et montagnes.</p>
+                <p class="body-copy">Et si les nuages s’invitent ? Gardez votre curiosité pour la prochaine éclaircie. Les étoiles, elles, ne sont jamais très loin.</p>
+              </div>
+              <div class="moon-art" role="img" aria-label="Illustration de la lune et des étoiles dans le ciel nocturne">
+                <span class="star star-a">✦</span><span class="star star-b">·</span><span class="star star-c">✧</span>
+                <div class="moon"></div>
+                <span class="star star-d">·</span><span class="star star-e">✦</span>
+                <span class="moon-caption">LA LUNE, NOTRE<br>VOISINE LUMINEUSE</span>
+              </div>
+            </div>
+            <div class="page-footer"><span>LE PETIT COURANT</span><span>LE CIEL EST À TOUT LE MONDE</span></div>
+          </article>
+
+          <article class="page last-page" data-page="4" aria-label="Dernière page">
+            <div class="last-ornament" aria-hidden="true">✳</div>
+            <p class="eyebrow">C’ÉTAIT LE PETIT COURANT</p>
+            <h2>À dimanche<br><span>prochain.</span></h2>
+            <p class="last-message">D’ici là, gardez les yeux ouverts<br>et la tête pleine de questions.</p>
+            <div class="last-rule"></div>
+            <p class="last-signoff">Merci d’avoir feuilleté<br><strong>notre journal.</strong></p>
+            <div class="page-footer"><span>LE PETIT COURANT</span><span>FIN DE L’ÉDITION · 05</span></div>
+          </article>
+        </div>
+
+        <button class="nav-button nav-next" type="button" aria-label="Page suivante">
+          <span aria-hidden="true">→</span>
+        </button>
+      </section>
+
+      <footer class="reader-controls">
+        <span class="interaction-hint"><span class="desktop-hint">Utilisez ← et → pour feuilleter</span><span class="touch-hint">Faites glisser pour feuilleter</span></span>
+        <div class="page-progress" aria-label="Progression dans le journal">
+          <span class="current-page">01</span>
+          <div class="progress-track"><span class="progress-fill"></span></div>
+          <span>05</span>
+        </div>
+        <span class="edition-date">UNE ÉDITION POUR PRENDRE LE TEMPS</span>
+      </footer>
+    </main>
+  </body>
+</html>
